@@ -3,6 +3,7 @@
 A production-ready, highly scalable, and fully automated self-hosted environment deployed on a Linux VPS. This infrastructure simplifies container orchestration and automates reverse proxying with Let's Encrypt SSL management.
 
 ---
+<img width="1361" height="648" alt="Screenshot_3" src="https://github.com/user-attachments/assets/5523a0d5-5acf-4674-9d17-594709276f45" />
 
 ## 🛠️ Architecture Overview
 This setup transforms a raw Linux VPS into a fully functional cloud engine:
@@ -10,6 +11,7 @@ This setup transforms a raw Linux VPS into a fully functional cloud engine:
 * **Reverse Proxy & Security:** Nginx Proxy Manager (NPM) acts as the gateway, routing traffic to internal Docker ports and automating SSL (HTTPS) provisioning.
 
 ---
+<img width="1361" height="648" alt="Screenshot_3" src="https://github.com/user-attachments/assets/edadc1d9-ac5d-47dd-82ae-8ed2bdef5086" />
 
 ## 🔧 Core Skills & Troubleshooting Demonstrated
 During this deployment, critical system administration challenges were solved:
